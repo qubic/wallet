@@ -721,5 +721,12 @@
       "checksumMismatch": "Signature checksum verification failed.",
       "accountRequired": "Please select an account"
     }
+  },
+  "deprecationBanner": {
+    "title": "The web wallet will be shut down on {{date}}.",
+    "message": "Keep your vault file and move to the Qubic Wallet app or the Chrome extension. Both can import your vault file.",
+    "ios": "Qubic Wallet for iOS",
+    "android": "Qubic Wallet for Android",
+    "extension": "Chrome extension"
   }
 }

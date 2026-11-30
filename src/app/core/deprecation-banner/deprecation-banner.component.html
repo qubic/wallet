@@ -1,0 +1,22 @@
+<ng-container *transloco="let t">
+  <div class="deprecation-banner" role="alert">
+    <div class="deprecation-banner-icon">
+      <mat-icon>warning_amber</mat-icon>
+    </div>
+    <div class="deprecation-banner-text">
+      <div class="deprecation-banner-title">{{ t('deprecationBanner.title', { date: deprecationDate }) }}</div>
+      <p>{{ t('deprecationBanner.message') }}</p>
+      <div class="deprecation-banner-links">
+        <a [href]="walletAppIosUrl" target="_blank" rel="noopener noreferrer">
+          <mat-icon>phone_iphone</mat-icon>{{ t('deprecationBanner.ios') }}
+        </a>
+        <a [href]="walletAppAndroidUrl" target="_blank" rel="noopener noreferrer">
+          <mat-icon>android</mat-icon>{{ t('deprecationBanner.android') }}
+        </a>
+        <a [href]="walletExtensionUrl" target="_blank" rel="noopener noreferrer">
+          <mat-icon>extension</mat-icon>{{ t('deprecationBanner.extension') }}
+        </a>
+      </div>
+    </div>
+  </div>
+</ng-container>

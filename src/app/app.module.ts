@@ -30,6 +30,7 @@ import { SeedEditDialog } from './main/edit-seed/seed-edit.component';
 import { MatTableModule } from '@angular/material/table';
 import { MatSortModule } from '@angular/material/sort';
 import { ConfigErrorComponent } from './lock/config-error/config-error.component';
+import { DeprecationBannerComponent } from './core/deprecation-banner/deprecation-banner.component';
 import { NotifysComponent } from './notifys/notifys.component';
 import { ConfirmDialog } from './core/confirm-dialog/confirm-dialog.component';
 import { OkDialog } from './core/ok-dialog/ok-dialog.component';
@@ -117,6 +118,7 @@ export const httpInterceptorProviders = [{ provide: HTTP_INTERCEPTORS, useClass:
     UnLockComponent,
     SeedEditDialog,
     ConfigErrorComponent,
+    DeprecationBannerComponent,
     NotifysComponent,
     ConfirmDialog,
     OkDialog,
