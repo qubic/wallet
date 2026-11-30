@@ -716,5 +716,12 @@
       "checksumMismatch": "La vérification de la somme de contrôle de la signature a échoué.",
       "accountRequired": "Veuillez sélectionner un compte"
     }
+  },
+  "deprecationBanner": {
+    "title": "Le portefeuille web sera fermé le {{date}}.",
+    "message": "Conservez votre fichier de coffre et passez à l'application Qubic Wallet ou à l'extension Chrome. Les deux peuvent importer votre fichier de coffre.",
+    "ios": "Qubic Wallet pour iOS",
+    "android": "Qubic Wallet pour Android",
+    "extension": "Extension Chrome"
   }
 }

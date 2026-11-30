@@ -716,5 +716,12 @@
       "checksumMismatch": "Verificatie van de handtekeningcontrolesom is mislukt.",
       "accountRequired": "Selecteer een account"
     }
+  },
+  "deprecationBanner": {
+    "title": "De webwallet wordt op {{date}} stopgezet.",
+    "message": "Bewaar je vault-bestand en stap over op de Qubic Wallet-app of de Chrome-extensie. Beide kunnen je vault-bestand importeren.",
+    "ios": "Qubic Wallet voor iOS",
+    "android": "Qubic Wallet voor Android",
+    "extension": "Chrome-extensie"
   }
 }

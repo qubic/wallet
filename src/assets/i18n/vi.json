@@ -719,5 +719,12 @@
       "checksumMismatch": "Xác minh tổng kiểm tra chữ ký thất bại.",
       "accountRequired": "Vui lòng chọn một tài khoản"
     }
+  },
+  "deprecationBanner": {
+    "title": "Ví web sẽ ngừng hoạt động vào {{date}}.",
+    "message": "Hãy giữ tệp vault của bạn và chuyển sang ứng dụng Qubic Wallet hoặc tiện ích mở rộng Chrome. Cả hai đều có thể nhập tệp vault của bạn.",
+    "ios": "Qubic Wallet cho iOS",
+    "android": "Qubic Wallet cho Android",
+    "extension": "Tiện ích mở rộng Chrome"
   }
 }

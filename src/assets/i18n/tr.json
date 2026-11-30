@@ -720,5 +720,12 @@
       "checksumMismatch": "İmza sağlama toplamı doğrulaması başarısız oldu.",
       "accountRequired": "Lütfen bir hesap seçin"
     }
+  },
+  "deprecationBanner": {
+    "title": "Web cüzdanı {{date}} tarihinde kapatılacak.",
+    "message": "Kasa dosyanızı saklayın ve Qubic Wallet uygulamasına veya Chrome eklentisine geçin. Her ikisi de kasa dosyanızı içe aktarabilir.",
+    "ios": "iOS için Qubic Wallet",
+    "android": "Android için Qubic Wallet",
+    "extension": "Chrome eklentisi"
   }
 }

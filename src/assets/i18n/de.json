@@ -718,5 +718,12 @@
       "checksumMismatch": "Signatur-Prüfsummenverifizierung fehlgeschlagen.",
       "accountRequired": "Bitte wählen Sie ein Konto aus"
     }
+  },
+  "deprecationBanner": {
+    "title": "Das Web-Wallet wird am {{date}} abgeschaltet.",
+    "message": "Bewahre deine Vault-Datei auf und wechsle zur Qubic Wallet App oder zur Chrome-Erweiterung. Beide können deine Vault-Datei importieren.",
+    "ios": "Qubic Wallet für iOS",
+    "android": "Qubic Wallet für Android",
+    "extension": "Chrome-Erweiterung"
   }
 }

@@ -718,5 +718,12 @@
       "checksumMismatch": "签名校验和验证失败。",
       "accountRequired": "请选择一个账户"
     }
+  },
+  "deprecationBanner": {
+    "title": "网页钱包将于 {{date}} 关闭。",
+    "message": "请保存好您的保险库文件，并迁移到 Qubic Wallet 应用或 Chrome 扩展程序。两者均可导入您的保险库文件。",
+    "ios": "Qubic Wallet iOS 版",
+    "android": "Qubic Wallet Android 版",
+    "extension": "Chrome 扩展程序"
   }
 }

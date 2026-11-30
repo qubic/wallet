@@ -1,0 +1,102 @@
+@import "../../../vars.scss";
+
+.deprecation-banner {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  border: 1px solid rgba($warning-color, 0.6);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba($warning-color, 0.14) 0%, rgba($warning-color, 0.03) 100%), #ffffff;
+  color: rgba(#000000, 0.87);
+
+  p {
+    margin: 4px 0 12px;
+    color: $dark-accent-text;
+    line-height: 1.45;
+  }
+}
+
+.deprecation-banner-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba($warning-color, 0.2);
+  color: #8a6d1f;
+}
+
+.deprecation-banner-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.deprecation-banner-title {
+  color: #7a5f14;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.deprecation-banner-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border: 1px solid rgba(#000000, 0.2);
+    border-radius: 24px;
+    color: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: border-color 0.15s, background-color 0.15s;
+
+    mat-icon {
+      font-size: 16px;
+      width: 16px;
+      height: 16px;
+    }
+
+    &:hover {
+      border-color: $mainColor;
+      background-color: rgba($mainColor, 0.1);
+    }
+  }
+}
+
+:host-context(.darkTheme) {
+  .deprecation-banner {
+    background: linear-gradient(135deg, rgba($warning-color, 0.14) 0%, rgba($warning-color, 0.02) 100%), $darkLighterBackgroundColor;
+    color: #ffffff;
+
+    p {
+      color: $light-accent-text;
+    }
+  }
+
+  .deprecation-banner-icon {
+    color: $warning-color;
+  }
+
+  .deprecation-banner-title {
+    color: $warning-color;
+  }
+
+  .deprecation-banner-links a {
+    border-color: rgba(#ffffff, 0.2);
+
+    &:hover {
+      border-color: $mainColor;
+      background-color: rgba($mainColor, 0.12);
+    }
+  }
+}

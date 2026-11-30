@@ -719,5 +719,12 @@
       "checksumMismatch": "署名チェックサムの検証に失敗しました。",
       "accountRequired": "アカウントを選択してください"
     }
+  },
+  "deprecationBanner": {
+    "title": "ウェブウォレットは {{date}} に終了します。",
+    "message": "ボールトファイルを保管し、Qubic Wallet アプリまたは Chrome 拡張機能に移行してください。どちらもボールトファイルをインポートできます。",
+    "ios": "Qubic Wallet iOS版",
+    "android": "Qubic Wallet Android版",
+    "extension": "Chrome 拡張機能"
   }
 }
