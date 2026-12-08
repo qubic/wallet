@@ -5,6 +5,14 @@
 
 * remove dead Qubic Feedback support link ([51727a5](https://github.com/qubic/wallet/commit/51727a5aa7c2d5eccbced7c25ce2ad6c02fb081b))
 
+## [4.27.0](https://github.com/qubic/wallet/compare/v4.26.4...v4.27.0) (2026-12-08)
+
+
+### Features
+
+* add web wallet deprecation banner ([40a08c7](https://github.com/qubic/wallet/commit/40a08c7eef21ac931b4887a7f2f97db06462a403))
+* add web wallet deprecation banner ([f491eaf](https://github.com/qubic/wallet/commit/f491eaf842ac7af1eda0bda84df8430811d15f75))
+
 ## [4.26.4](https://github.com/qubic/wallet/compare/v4.26.3...v4.26.4) (2026-10-18)
 
 
