@@ -715,5 +715,12 @@
       "checksumMismatch": "Проверка контрольной суммы подписи не пройдена.",
       "accountRequired": "Пожалуйста, выберите аккаунт"
     }
+  },
+  "deprecationBanner": {
+    "title": "Веб-кошелёк будет отключён {{date}}.",
+    "message": "Сохраните файл хранилища и перейдите на приложение Qubic Wallet или расширение для Chrome. Оба могут импортировать ваш файл хранилища.",
+    "ios": "Qubic Wallet для iOS",
+    "android": "Qubic Wallet для Android",
+    "extension": "Расширение для Chrome"
   }
 }

@@ -716,5 +716,12 @@
       "checksumMismatch": "La verificación de la suma de comprobación de la firma falló.",
       "accountRequired": "Por favor, seleccione una cuenta"
     }
+  },
+  "deprecationBanner": {
+    "title": "La billetera web se cerrará el {{date}}.",
+    "message": "Guarda tu archivo de bóveda y cámbiate a la app Qubic Wallet o a la extensión de Chrome. Ambas pueden importar tu archivo de bóveda.",
+    "ios": "Qubic Wallet para iOS",
+    "android": "Qubic Wallet para Android",
+    "extension": "Extensión de Chrome"
   }
 }

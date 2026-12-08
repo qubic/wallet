@@ -715,5 +715,12 @@
       "checksumMismatch": "Falha na verificação da soma de verificação da assinatura.",
       "accountRequired": "Por favor, selecione uma conta"
     }
+  },
+  "deprecationBanner": {
+    "title": "A carteira web será desativada em {{date}}.",
+    "message": "Guarde o seu arquivo de cofre e mude para o app Qubic Wallet ou para a extensão do Chrome. Ambos podem importar o seu arquivo de cofre.",
+    "ios": "Qubic Wallet para iOS",
+    "android": "Qubic Wallet para Android",
+    "extension": "Extensão do Chrome"
   }
 }

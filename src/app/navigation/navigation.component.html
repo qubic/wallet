@@ -61,6 +61,7 @@
     </div>
     <div *ngIf="!walletService.isWalletReady && !walletService.configError" class="content-container">
       <div class="open-wallet-screen">
+        <qli-deprecation-banner></qli-deprecation-banner>
         <router-outlet></router-outlet>
       </div>
     </div>
@@ -122,6 +123,9 @@
       </mat-sidenav>
 
       <mat-sidenav-content>
+        <div class="deprecation-banner-wrapper">
+          <qli-deprecation-banner></qli-deprecation-banner>
+        </div>
         <router-outlet></router-outlet>
       </mat-sidenav-content>
     </mat-sidenav-container>
