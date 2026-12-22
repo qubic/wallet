@@ -722,7 +722,7 @@
   },
   "deprecationBanner": {
     "title": "Ví web sẽ ngừng hoạt động vào {{date}}.",
-    "message": "Hãy giữ tệp vault của bạn và chuyển sang ứng dụng Qubic Wallet cho máy tính, ứng dụng di động hoặc tiện ích mở rộng Chrome. Tất cả đều có thể nhập tệp vault của bạn.",
+    "message": "Hãy giữ tệp Vault của bạn và chuyển sang ứng dụng Qubic Wallet cho máy tính, ứng dụng di động hoặc tiện ích mở rộng Chrome. Tất cả đều có thể nhập tệp Vault của bạn.",
     "desktop": "Qubic Wallet cho máy tính",
     "ios": "Qubic Wallet cho iOS",
     "android": "Qubic Wallet cho Android",

@@ -719,7 +719,7 @@
   },
   "deprecationBanner": {
     "title": "De webwallet wordt op {{date}} stopgezet.",
-    "message": "Bewaar je vault-bestand en stap over op de Qubic Wallet-desktopapp, de mobiele app of de Chrome-extensie. Ze kunnen allemaal je vault-bestand importeren.",
+    "message": "Bewaar uw kluisbestand en stap over op de Qubic Wallet-desktopapp, de mobiele app of de Chrome-extensie. Ze kunnen allemaal uw kluisbestand importeren.",
     "desktop": "Qubic Wallet voor desktop",
     "ios": "Qubic Wallet voor iOS",
     "android": "Qubic Wallet voor Android",
