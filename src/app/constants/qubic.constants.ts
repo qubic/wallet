@@ -45,7 +45,8 @@ export const REVOKE_RIGHTS_IDENTIFIERS = [
  * Web wallet deprecation: the date the web wallet stops being available,
  * and the wallets users are pointed to in the deprecation banner.
  */
-export const WEB_WALLET_END_DATE = new Date(2026, 11, 15);
+export const WEB_WALLET_END_DATE = new Date(2026, 11, 31);
+export const WALLET_DESKTOP_URL = 'https://github.com/qubic/Qubic.NET.Wallet';
 export const WALLET_APP_IOS_URL = 'https://apps.apple.com/us/app/qubic-wallet/id6502265811';
 export const WALLET_APP_ANDROID_URL = 'https://play.google.com/store/apps/details?id=org.qubic.wallet';
 export const WALLET_EXTENSION_URL = 'https://chromewebstore.google.com/detail/qubic-wallet/faikgnccfganegkhioimnccfjikbeldn';

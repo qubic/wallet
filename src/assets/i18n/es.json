@@ -719,7 +719,8 @@
   },
   "deprecationBanner": {
     "title": "La billetera web se cerrará el {{date}}.",
-    "message": "Guarda tu archivo de bóveda y cámbiate a la app Qubic Wallet o a la extensión de Chrome. Ambas pueden importar tu archivo de bóveda.",
+    "message": "Guarda tu archivo de bóveda y cámbiate a la app de escritorio o móvil de Qubic Wallet, o a la extensión de Chrome. Todas pueden importar tu archivo de bóveda.",
+    "desktop": "Qubic Wallet para escritorio",
     "ios": "Qubic Wallet para iOS",
     "android": "Qubic Wallet para Android",
     "extension": "Extensión de Chrome"

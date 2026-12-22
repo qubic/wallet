@@ -7,6 +7,9 @@
       <div class="deprecation-banner-title">{{ t('deprecationBanner.title', { date: deprecationDate }) }}</div>
       <p>{{ t('deprecationBanner.message') }}</p>
       <div class="deprecation-banner-links">
+        <a [href]="walletDesktopUrl" target="_blank" rel="noopener noreferrer">
+          <mat-icon>desktop_windows</mat-icon>{{ t('deprecationBanner.desktop') }}
+        </a>
         <a [href]="walletAppIosUrl" target="_blank" rel="noopener noreferrer">
           <mat-icon>phone_iphone</mat-icon>{{ t('deprecationBanner.ios') }}
         </a>

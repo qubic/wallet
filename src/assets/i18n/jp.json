@@ -722,7 +722,8 @@
   },
   "deprecationBanner": {
     "title": "ウェブウォレットは {{date}} に終了します。",
-    "message": "ボールトファイルを保管し、Qubic Wallet アプリまたは Chrome 拡張機能に移行してください。どちらもボールトファイルをインポートできます。",
+    "message": "ボールトファイルを保管し、Qubic Wallet のデスクトップアプリ、モバイルアプリ、または Chrome 拡張機能に移行してください。いずれもボールトファイルをインポートできます。",
+    "desktop": "Qubic Wallet デスクトップ版",
     "ios": "Qubic Wallet iOS版",
     "android": "Qubic Wallet Android版",
     "extension": "Chrome 拡張機能"
