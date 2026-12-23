@@ -721,7 +721,8 @@
   },
   "deprecationBanner": {
     "title": "Das Web-Wallet wird am {{date}} abgeschaltet.",
-    "message": "Bewahre deine Vault-Datei auf und wechsle zur Qubic Wallet App oder zur Chrome-Erweiterung. Beide können deine Vault-Datei importieren.",
+    "message": "Bewahren Sie Ihre Tresor-Datei auf und wechseln Sie zur Qubic Wallet Desktop-App, zur mobilen App oder zur Chrome-Erweiterung. Alle können Ihre Tresor-Datei importieren.",
+    "desktop": "Qubic Wallet für Desktop",
     "ios": "Qubic Wallet für iOS",
     "android": "Qubic Wallet für Android",
     "extension": "Chrome-Erweiterung"

@@ -718,7 +718,8 @@
   },
   "deprecationBanner": {
     "title": "A carteira web será desativada em {{date}}.",
-    "message": "Guarde o seu arquivo de cofre e mude para o app Qubic Wallet ou para a extensão do Chrome. Ambos podem importar o seu arquivo de cofre.",
+    "message": "Guarde o seu arquivo de cofre e mude para o app Qubic Wallet para desktop ou celular, ou para a extensão do Chrome. Todos podem importar o seu arquivo de cofre.",
+    "desktop": "Qubic Wallet para desktop",
     "ios": "Qubic Wallet para iOS",
     "android": "Qubic Wallet para Android",
     "extension": "Extensão do Chrome"

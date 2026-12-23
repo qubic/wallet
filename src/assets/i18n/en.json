@@ -724,7 +724,8 @@
   },
   "deprecationBanner": {
     "title": "The web wallet will be shut down on {{date}}.",
-    "message": "Keep your vault file and move to the Qubic Wallet app or the Chrome extension. Both can import your vault file.",
+    "message": "Keep your vault file and move to the Qubic Wallet desktop app, mobile app or Chrome extension. All of them can import your vault file.",
+    "desktop": "Qubic Wallet for desktop",
     "ios": "Qubic Wallet for iOS",
     "android": "Qubic Wallet for Android",
     "extension": "Chrome extension"

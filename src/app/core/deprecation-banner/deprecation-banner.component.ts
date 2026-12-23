@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { TranslocoService } from '@ngneat/transloco';
 import {
   WEB_WALLET_END_DATE,
+  WALLET_DESKTOP_URL,
   WALLET_APP_IOS_URL,
   WALLET_APP_ANDROID_URL,
   WALLET_EXTENSION_URL,
@@ -13,6 +14,7 @@ import {
   styleUrls: ['./deprecation-banner.component.scss'],
 })
 export class DeprecationBannerComponent {
+  public readonly walletDesktopUrl = WALLET_DESKTOP_URL;
   public readonly walletAppIosUrl = WALLET_APP_IOS_URL;
   public readonly walletAppAndroidUrl = WALLET_APP_ANDROID_URL;
   public readonly walletExtensionUrl = WALLET_EXTENSION_URL;

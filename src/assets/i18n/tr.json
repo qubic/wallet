@@ -723,7 +723,8 @@
   },
   "deprecationBanner": {
     "title": "Web cüzdanı {{date}} tarihinde kapatılacak.",
-    "message": "Kasa dosyanızı saklayın ve Qubic Wallet uygulamasına veya Chrome eklentisine geçin. Her ikisi de kasa dosyanızı içe aktarabilir.",
+    "message": "Kasa dosyanızı saklayın ve Qubic Wallet masaüstü uygulamasına, mobil uygulamasına veya Chrome eklentisine geçin. Hepsi kasa dosyanızı içe aktarabilir.",
+    "desktop": "Masaüstü için Qubic Wallet",
     "ios": "iOS için Qubic Wallet",
     "android": "Android için Qubic Wallet",
     "extension": "Chrome eklentisi"

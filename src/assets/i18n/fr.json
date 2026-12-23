@@ -719,7 +719,8 @@
   },
   "deprecationBanner": {
     "title": "Le portefeuille web sera fermé le {{date}}.",
-    "message": "Conservez votre fichier de coffre et passez à l'application Qubic Wallet ou à l'extension Chrome. Les deux peuvent importer votre fichier de coffre.",
+    "message": "Conservez votre fichier Vault et passez à l'application de bureau ou mobile Qubic Wallet, ou à l'extension Chrome. Toutes peuvent importer votre fichier Vault.",
+    "desktop": "Qubic Wallet pour ordinateur",
     "ios": "Qubic Wallet pour iOS",
     "android": "Qubic Wallet pour Android",
     "extension": "Extension Chrome"
