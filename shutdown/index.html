@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Qubic - Wallet</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 32px 20px;
+      background: #101820;
+      color: #fff;
+      font: 400 16px/1.5 "Space Grotesk", system-ui, sans-serif;
+    }
+
+    main {
+      width: 100%;
+      max-width: 560px;
+      margin: auto 0;
+      padding: 40px 0;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(26px, 6vw, 34px);
+      font-weight: 700;
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+
+    p { margin: 0 0 24px; color: rgba(255, 255, 255, 0.7); }
+
+    a { color: #1bdef5; }
+
+    a:focus-visible { outline: 2px solid #1bdef5; outline-offset: 2px; }
+
+    .safe { margin-bottom: 8px; color: #fff; }
+
+    .wallets {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin: 0 0 24px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .wallets a {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      height: 100%;
+      padding: 14px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      background: #192531;
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .wallets a:hover { border-color: #1bdef5; background: #1b2f3d; }
+
+    .wallets svg { flex-shrink: 0; width: 22px; height: 22px; fill: #1bdef5; }
+
+    .warning {
+      padding: 14px 16px;
+      border: 1px solid rgba(205, 167, 71, 0.6);
+      border-radius: 12px;
+      background: rgba(205, 167, 71, 0.12);
+      color: #e0c67f;
+    }
+
+    .help { margin: 0; font-size: 15px; }
+  </style>
+</head>
+
+<body>
+  <img src="assets/logos/qubic_wallet_dark.svg" alt="Qubic Wallet" width="154" height="25">
+
+  <main>
+    <h1 data-text="title">The Qubic web wallet was retired on December 31, 2026.</h1>
+    <p class="safe" data-text="safe">Your funds are safe. Only the way you access them has changed.</p>
+    <p data-text="message">Import your latest vault file into one of these official wallets:</p>
+
+    <ul class="wallets">
+      <li>
+        <a href="https://github.com/qubic/Qubic.NET.Wallet" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 2H3a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm0 14H3V4h18v12z"/></svg>
+          <span data-text="desktop">Qubic Wallet for desktop</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://apps.apple.com/us/app/qubic-wallet/id6502265811" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H8a3 3 0 0 0-3 3v16a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3zm-2 20h-4v-1h4v1zm3.25-3H6.75V4h10.5v14z"/></svg>
+          <span data-text="ios">Qubic Wallet for iOS</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://play.google.com/store/apps/details?id=org.qubic.wallet" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.23a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+          <span data-text="android">Qubic Wallet for Android</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://chromewebstore.google.com/detail/qubic-wallet/faikgnccfganegkhioimnccfjikbeldn" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 0 5.4H2V20c0 1.1.9 2 2 2h3.8v-1.5a2.7 2.7 0 0 1 5.4 0V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5z"/></svg>
+          <span data-text="extension">Chrome extension</span>
+        </a>
+      </li>
+    </ul>
+
+    <p class="warning" data-text="warning">The Qubic team will never ask for your seed, vault password or private keys.</p>
+    <p class="help">
+      <a href="https://join.qubic.org/discord" target="_blank" rel="noopener noreferrer" data-text="help">Need help? Ask on Discord</a>
+    </p>
+  </main>
+
+  <script>
+    // English is the page's default text. Language codes match the old wallet.
+    const translations = {
+      de: {
+        title: 'Das Qubic Web-Wallet wurde am {date} eingestellt.',
+        safe: 'Ihr Guthaben ist sicher. Nur der Zugriff darauf hat sich geändert.',
+        message: 'Importieren Sie Ihre neueste Tresor-Datei in eines dieser offiziellen Wallets:',
+        desktop: 'Qubic Wallet für Desktop', ios: 'Qubic Wallet für iOS', android: 'Qubic Wallet für Android', extension: 'Chrome-Erweiterung',
+        warning: 'Das Qubic-Team fragt Sie niemals nach Ihrem Seed, Ihrem Tresor-Passwort oder Ihren privaten Schlüsseln.',
+        help: 'Brauchen Sie Hilfe? Fragen Sie auf Discord',
+      },
+      es: {
+        title: 'La billetera web de Qubic se retiró el {date}.',
+        safe: 'Tus fondos están seguros. Solo ha cambiado la forma de acceder a ellos.',
+        message: 'Importa tu archivo de bóveda más reciente en una de estas billeteras oficiales:',
+        desktop: 'Qubic Wallet para escritorio', ios: 'Qubic Wallet para iOS', android: 'Qubic Wallet para Android', extension: 'Extensión de Chrome',
+        warning: 'El equipo de Qubic nunca te pedirá tu seed, la contraseña de tu bóveda ni tus claves privadas.',
+        help: '¿Necesitas ayuda? Pregunta en Discord',
+      },
+      fr: {
+        title: 'Le portefeuille web Qubic a été fermé le {date}.',
+        safe: 'Vos fonds sont en sécurité. Seule la façon d\'y accéder a changé.',
+        message: 'Importez votre fichier Vault le plus récent dans l\'un de ces portefeuilles officiels :',
+        desktop: 'Qubic Wallet pour ordinateur', ios: 'Qubic Wallet pour iOS', android: 'Qubic Wallet pour Android', extension: 'Extension Chrome',
+        warning: 'L\'équipe Qubic ne vous demandera jamais votre seed, le mot de passe de votre Vault ou vos clés privées.',
+        help: 'Besoin d\'aide ? Demandez sur Discord',
+      },
+      nl: {
+        title: 'De Qubic-webwallet is op {date} stopgezet.',
+        safe: 'Uw tegoed is veilig. Alleen de manier waarop u er toegang toe krijgt is veranderd.',
+        message: 'Importeer uw nieuwste kluisbestand in een van deze officiële wallets:',
+        desktop: 'Qubic Wallet voor desktop', ios: 'Qubic Wallet voor iOS', android: 'Qubic Wallet voor Android', extension: 'Chrome-extensie',
+        warning: 'Het Qubic-team vraagt u nooit om uw seed, het wachtwoord van uw kluis of uw privésleutels.',
+        help: 'Hulp nodig? Vraag het op Discord',
+      },
+      pt: {
+        title: 'A carteira web da Qubic foi desativada em {date}.',
+        safe: 'Seus fundos estão seguros. Só mudou a forma de acessá-los.',
+        message: 'Importe o seu arquivo de cofre mais recente em uma destas carteiras oficiais:',
+        desktop: 'Qubic Wallet para desktop', ios: 'Qubic Wallet para iOS', android: 'Qubic Wallet para Android', extension: 'Extensão do Chrome',
+        warning: 'A equipe da Qubic nunca pedirá sua seed, a senha do seu cofre ou suas chaves privadas.',
+        help: 'Precisa de ajuda? Pergunte no Discord',
+      },
+      ru: {
+        title: 'С {date} веб-кошелёк Qubic закрыт.',
+        safe: 'Ваши средства в безопасности. Изменился только способ доступа к ним.',
+        message: 'Импортируйте ваш последний файл Vault в один из этих официальных кошельков:',
+        desktop: 'Qubic Wallet для компьютера', ios: 'Qubic Wallet для iOS', android: 'Qubic Wallet для Android', extension: 'Расширение для Chrome',
+        warning: 'Команда Qubic никогда не попросит ваш seed, пароль от Vault или приватные ключи.',
+        help: 'Нужна помощь? Спросите в Discord',
+      },
+      tr: {
+        title: 'Qubic web cüzdanı {date} tarihinde kapatıldı.',
+        safe: 'Varlıklarınız güvende. Yalnızca onlara erişim şekliniz değişti.',
+        message: 'En güncel kasa dosyanızı bu resmi cüzdanlardan birine aktarın:',
+        desktop: 'Masaüstü için Qubic Wallet', ios: 'iOS için Qubic Wallet', android: 'Android için Qubic Wallet', extension: 'Chrome eklentisi',
+        warning: 'Qubic ekibi sizden asla seed\'inizi, kasa şifrenizi veya özel anahtarlarınızı istemez.',
+        help: 'Yardıma mı ihtiyacınız var? Discord\'da sorun',
+      },
+      vi: {
+        title: 'Ví web Qubic đã ngừng hoạt động vào {date}.',
+        safe: 'Tài sản của bạn vẫn an toàn. Chỉ có cách truy cập là thay đổi.',
+        message: 'Hãy nhập tệp Vault mới nhất của bạn vào một trong các ví chính thức sau:',
+        desktop: 'Qubic Wallet cho máy tính', ios: 'Qubic Wallet cho iOS', android: 'Qubic Wallet cho Android', extension: 'Tiện ích mở rộng Chrome',
+        warning: 'Đội ngũ Qubic sẽ không bao giờ hỏi Seed, mật khẩu Vault hoặc khóa riêng tư của bạn.',
+        help: 'Cần trợ giúp? Hãy hỏi trên Discord',
+      },
+      cn: {
+        title: 'Qubic 网页钱包已于 {date} 关闭。',
+        safe: '您的资金是安全的，只是访问方式发生了变化。',
+        message: '请将您最新的金库文件导入以下任一官方钱包：',
+        desktop: 'Qubic Wallet 桌面版', ios: 'Qubic Wallet iOS 版', android: 'Qubic Wallet Android 版', extension: 'Chrome 扩展程序',
+        warning: 'Qubic 团队绝不会向您索要种子、金库密码或私钥。',
+        help: '需要帮助？请在 Discord 上提问',
+      },
+      jp: {
+        title: 'Qubic ウェブウォレットは {date} に終了しました。',
+        safe: '資産は安全です。アクセス方法が変わっただけです。',
+        message: '最新のヴォールトファイルを、次のいずれかの公式ウォレットにインポートしてください：',
+        desktop: 'Qubic Wallet デスクトップ版', ios: 'Qubic Wallet iOS版', android: 'Qubic Wallet Android版', extension: 'Chrome 拡張機能',
+        warning: 'Qubic チームがシード、ヴォールトのパスワード、秘密鍵を尋ねることは決してありません。',
+        help: 'お困りですか？Discord でご質問ください',
+      },
+    };
+    const locales = { cn: 'zh', jp: 'ja' };
+
+    // The language picked in the old wallet wins, then the browser's languages.
+    function pickLanguage() {
+      let saved = null;
+      try { saved = localStorage.getItem('translocoLang'); } catch { /* storage blocked */ }
+      const wanted = [saved, ...navigator.languages.map((l) => l.slice(0, 2).toLowerCase())]
+        .map((l) => ({ zh: 'cn', ja: 'jp' })[l] ?? l);
+      return wanted.find((l) => l === 'en' || Object.hasOwn(translations, l)) ?? 'en';
+    }
+
+    // The retired service worker reloads old wallet tabs on /?retired=1 to get past caches.
+    if (location.search) history.replaceState(null, '', location.pathname);
+
+    const lang = pickLanguage();
+    if (lang !== 'en') {
+      const locale = locales[lang] ?? lang;
+      const date = new Date(2026, 11, 31).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric' });
+      document.documentElement.lang = locale;
+      for (const el of document.querySelectorAll('[data-text]')) {
+        el.textContent = translations[lang][el.dataset.text].replace('{date}', date);
+      }
+    }
+  </script>
+</body>
+
+</html>
